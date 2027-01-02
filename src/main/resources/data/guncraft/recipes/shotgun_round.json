@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["I", "G", "C"],
+  "key": {
+    "I": {"item": "minecraft:iron_nugget"},
+    "G": {"item": "guncraft:gunpowder"},
+    "C": {"item": "guncraft:casing"}
+  },
+  "result": {"item": "guncraft:shotgun_round", "count": 4}
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["III", "ICI", "III"],
+  "key": {
+    "I": {"item": "minecraft:iron_ingot"},
+    "C": {"item": "guncraft:magazine_standard"}
+  },
+  "result": {"item": "guncraft:magazine_box_small"}
+}

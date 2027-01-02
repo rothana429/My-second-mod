@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["ICI", "GRG", "ICI"],
+  "key": {
+    "I": {"item": "minecraft:iron_ingot"},
+    "C": {"item": "minecraft:copper_ingot"},
+    "G": {"item": "minecraft:gold_ingot"},
+    "R": {"item": "guncraft:energy_dust"}
+  },
+  "result": {"item": "guncraft:battery"}
+}

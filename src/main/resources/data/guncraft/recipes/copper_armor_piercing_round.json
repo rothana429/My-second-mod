@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["C", "I", "A"],
+  "key": {
+    "C": {"item": "minecraft:copper_ingot"},
+    "I": {"item": "minecraft:iron_ingot"},
+    "A": {"item": "guncraft:casing"}
+  },
+  "result": {"item": "guncraft:copper_armor_piercing_round", "count": 4}
+}

@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": ["guncraft:energy_ore", "guncraft:gunpowder_ore"],
+  "step": "underground_ores"
+}

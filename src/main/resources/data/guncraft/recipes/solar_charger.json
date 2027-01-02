@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["GGG", "CIC", "IPI"],
+  "key": {
+    "G": {"item": "minecraft:glass"},
+    "C": {"item": "minecraft:copper_ingot"},
+    "I": {"item": "minecraft:iron_ingot"},
+    "P": {"item": "minecraft:daylight_detector"}
+  },
+  "result": {"item": "guncraft:solar_charger"}
+}
